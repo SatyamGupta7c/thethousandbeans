@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Về chúng tôi · The Thousand Beans</title>
+<meta name="description" content="The Thousand Beans: từ nông trại đến tách. Robusta rang đậm pha phin, Arabica ủ lạnh, espresso và pour-over · From farm to cup in Saigon.">
+<meta name="theme-color" content="#F5EFE6">
+<script>
+  (function () {
+    var t = localStorage.getItem("tb-theme");
+    if (!t) t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+    document.documentElement.dataset.theme = t;
+  })();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=14">
+<script src="cafe-data.js?v=12"></script>
+</head>
+<body class="lang-vi page-about">
+
+<div class="scroll-progress" aria-hidden="true"></div>
+
+<header class="nav" data-nav>
+  <a class="brand" href="index.html" aria-label="The Thousand Beans, home">
+    <svg class="brand-bean" viewBox="0 0 32 32" aria-hidden="true"><ellipse cx="16" cy="16" rx="10" ry="13" transform="rotate(30 16 16)"/><path d="M10 7c5 5 7 12 12 18" /></svg>
+    <span>The Thousand Beans</span>
+  </a>
+  <nav class="nav-links" aria-label="Main">
+    <a href="index.html"><span class="t-vi">Trang chủ</span><span class="t-en">Home</span></a>
+    <a href="#farm"><span class="t-vi">Câu chuyện</span><span class="t-en">Story</span></a>
+    <a href="#beans"><span class="t-vi">Hạt cà phê</span><span class="t-en">Beans</span></a>
+    <a href="#roast"><span class="t-vi">Độ rang</span><span class="t-en">Roast</span></a>
+    <a href="#name"><span class="t-vi">Cái tên</span><span class="t-en">The name</span></a>
+    <a href="#brew"><span class="t-vi">Cách pha</span><span class="t-en">How we brew</span></a>
+    <a href="index.html#menu"><span class="t-vi">Thực đơn</span><span class="t-en">Menu</span></a>
+  </nav>
+  <div class="nav-tools">
+    <button class="icon-btn" type="button" data-theme-toggle aria-label="Toggle light and dark mode">
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>
+    </button>
+    <div class="lang-switch" role="group" aria-label="Language">
+      <button type="button" data-lang="vi" aria-pressed="true">VI</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO: latte art video -->
+  <section class="ab-hero">
+    <video class="ab-hero-video" data-autoplay muted loop playsinline preload="auto" poster="video/latte-art-poster.jpg" aria-hidden="true">
+      <source src="video/latte-art.mp4" type="video/mp4">
+    </video>
+    <div class="ab-hero-shade"></div>
+    <div class="ab-hero-content">
+      <p class="eyebrow reveal"><span class="t-vi">Về chúng tôi · Từ 2022</span><span class="t-en">About us · Since 2022</span></p>
+      <h1 class="reveal"><span class="t-vi">Từ nông trại<br>đến tách</span><span class="t-en">From farm<br>to cup</span></h1>
+      <p class="ab-hero-lead reveal"><span class="t-vi">The Thousand Beans Coffee tự hào là thương hiệu cà phê kiểm soát quy trình “from farm to cup”: từ nông trại đến tách cà phê.</span><span class="t-en">The Thousand Beans Coffee looks after its coffee the whole way, “from farm to cup”: from the farm where it grows to the cup in your hands.</span></p>
+    </div>
+    <a class="scroll-cue" href="#farm" aria-label="Scroll down"><span></span></a>
+  </section>
+
+  <!-- FARM TO CUP -->
+  <section class="section" id="farm">
+    <div class="ab-split">
+      <div class="ab-copy">
+        <p class="kicker reveal"><span class="t-vi">Câu chuyện</span><span class="t-en">Our story</span></p>
+        <h2 class="reveal"><span class="t-vi">100% hạt cà phê Việt Nam</span><span class="t-en">100% Vietnamese coffee beans</span></h2>
+        <p class="lead reveal"><span class="t-vi">Chúng tôi làm việc chủ yếu với hạt cà phê Việt Nam: Arabica, Robusta và Liberica, từ các vùng trồng Đà Lạt, Cầu Đất, Đơn Dương (Lâm Đồng) và Gia Lai. Chúng tôi không dùng hạt nhập khẩu.</span><span class="t-en">We work mainly with Vietnamese beans: Arabica, Robusta and Liberica, from growing regions such as Đà Lạt, Cầu Đất and Đơn Dương in Lâm Đồng, and Gia Lai. We do not use imported beans.</span></p>
+        <p class="lead reveal"><span class="t-vi">Là một quán nhỏ, chúng tôi chưa có dịp đi hết các vùng cà phê Việt Nam. Thỉnh thoảng, quán mang về một ít hạt từ vùng mới, để cả quán và khách cùng khám phá những gương mặt khác của cà phê Việt.</span><span class="t-en">As a small coffee business, we haven't yet explored all of Vietnam's coffee regions. From time to time we bring in small batches from new places, so we and our guests can discover different sides of Vietnamese coffee.</span></p>
+        <ul class="ab-regions reveal" aria-label="Growing regions">
+          <li>Đà Lạt</li><li>Cầu Đất</li><li>Đơn Dương</li><li>Gia Lai</li>
+        </ul>
+      </div>
+      <figure class="ab-photo reveal"><img src="images/barista-pour-over.jpg" alt="Barista making a pour-over at the wooden bar" loading="lazy"></figure>
+    </div>
+
+    <ol class="ab-journey">
+      <li class="reveal">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 42V20"/><path d="M24 26c-7 0-12-5-12-12 7 0 12 5 12 12zM24 22c0-7 5-12 12-12 0 7-5 12-12 12z"/><circle cx="15" cy="34" r="3"/><circle cx="33" cy="34" r="3"/></svg>
+        <span class="ab-step">01</span>
+        <strong><span class="t-vi">Nông trại</span><span class="t-en">Farm</span></strong>
+        <span><span class="t-vi">Hạt từ các nông trại Việt Nam như Proh Farm (Đơn Dương) và Fair Farm (Gia Lai).</span><span class="t-en">Beans from Vietnamese farms such as Proh Farm (Đơn Dương) and Fair Farm (Gia Lai).</span></span>
+      </li>
+      <li class="reveal">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><ellipse cx="24" cy="24" rx="11" ry="15" transform="rotate(30 24 24)"/><path d="M17 12c6 6 8 15 14 24"/></svg>
+        <span class="ab-step">02</span>
+        <strong><span class="t-vi">Rang</span><span class="t-en">Roast</span></strong>
+        <span><span class="t-vi">Rang ngay tại quán, 100% tự nhiên, không phụ gia, giữ trọn hương vị gốc của hạt.</span><span class="t-en">Roasted in-house, 100% natural with no additives, keeping the beans' own character.</span></span>
+      </li>
+      <li class="reveal">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M12 10h24l-4 12H16z"/><path d="M16 22c0 9 16 9 16 0M24 31v8M18 39h12"/></svg>
+        <span class="ab-step">03</span>
+        <strong><span class="t-vi">Pha</span><span class="t-en">Brew</span></strong>
+        <span><span class="t-vi">Độ xay, nhiệt độ nước và thời gian quyết định ly cà phê.</span><span class="t-en">Grind, water temperature and time decide how the cup tastes.</span></span>
+      </li>
+      <li class="reveal">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M9 18h24v10a10 10 0 0 1-10 10h-4A10 10 0 0 1 9 28z"/><path d="M33 20h3a5 5 0 0 1 0 10h-3M16 6v6M22 6v6M28 6v6"/></svg>
+        <span class="ab-step">04</span>
+        <strong><span class="t-vi">Tách</span><span class="t-en">Cup</span></strong>
+        <span><span class="t-vi">Phục vụ tận bàn, nóng hoặc đá, theo gu của bạn.</span><span class="t-en">Brought to your table, hot or iced, the way you like it.</span></span>
+      </li>
+    </ol>
+  </section>
+
+  <!-- THE NAME -->
+  <section class="section section-dark ab-name" id="name">
+    <div class="ab-name-grid">
+      <div class="ab-name-copy">
+        <p class="kicker reveal"><span class="t-vi">Ý nghĩa cái tên</span><span class="t-en">The meaning of the name</span></p>
+        <blockquote class="ab-name-quote reveal"><span class="t-vi">Một hạt cà phê có thể đứng một mình, nhưng nhiều hạt cùng nhau sẽ tạo nên điều lớn lao hơn.</span><span class="t-en">A single coffee bean may stand alone, but many beans together create something greater.</span></blockquote>
+        <p class="reveal"><span class="t-vi">The Thousand Beans bắt đầu từ những người làm cà phê và thật sự yêu cà phê. Với chúng tôi, cái tên này là mong muốn được chia sẻ, học hỏi và luôn cởi mở với tất cả những gì cà phê mang lại. Cà phê không chỉ là thức uống, mà còn là cách để mọi người đến gần nhau hơn.</span><span class="t-en">The Thousand Beans began with people who work with coffee and genuinely love it. To us the name stands for a wish to share, to learn, and to stay open to everything coffee has to offer. Coffee is not just a drink; it is a way of bringing people together.</span></p>
+        <p class="reveal"><span class="t-vi">Là người Việt, chúng tôi mong góp một phần nhỏ vào sự phát triển của cà phê Việt Nam, và kể câu chuyện cà phê, văn hoá Việt với thế giới.</span><span class="t-en">As Vietnamese people, we hope to play our own small part in growing Vietnamese coffee, and to share its story, and the richness of Vietnamese culture, with the world.</span></p>
+        <p class="ab-tags reveal">#coffeeissharing · #vietnamesecoffee · #specialtycoffeevietnam</p>
+      </div>
+      <figure class="ab-award reveal">
+        <img src="images/award-plaque.jpg" alt="Flavors Vietnam plaque: The Thousand Beans, Most Loved Coffee Shop, presented by Vietcetera" loading="lazy">
+        <figcaption><strong>Most Loved Coffee Shop</strong><span>Flavors Vietnam · Vietcetera</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- BEANS -->
+  <section class="section section-soft" id="beans">
+    <div class="ab-quote">
+      <figure class="ab-buddy reveal"><img src="images/phin-buddy.jpg" alt="The Thousand Beans mascot wearing a golden phin as a hat" loading="lazy"></figure>
+      <div>
+        <p class="kicker reveal"><span class="t-vi">Đặc trưng cà phê Việt Nam</span><span class="t-en">What makes Vietnamese coffee</span></p>
+        <blockquote class="reveal">
+          <span class="t-vi">Nếu bạn hỏi “Đặc trưng của cà phê Việt Nam là gì?”, The Thousand Beans sẽ trả lời rằng: <b>Robusta</b> rang đậm pha bằng <b>Phin</b>.</span>
+          <span class="t-en">Ask us “What is special about Vietnamese coffee?” and The Thousand Beans will answer: dark-roasted <b>Robusta</b>, brewed in a <b>Phin</b>.</span>
+        </blockquote>
+        <p class="lead reveal"><span class="t-vi">Phin của quán là 70% Robusta và 30% Arabica, rang vừa đậm, hợp với khẩu vị người Việt. Phin có 2 hình thức pha chế: nguyên bản và phối trộn, bạn chọn theo gu của mình.</span><span class="t-en">Our phin blend is 70% Robusta and 30% Arabica, roasted medium-dark to suit the Vietnamese palate. It comes two ways, single origin or blended: pick the one you like.</span></p>
+      </div>
+    </div>
+
+    <div class="section-head ab-beans-head">
+      <h2 class="reveal"><span class="t-vi">Ba loại hạt, ba tính cách</span><span class="t-en">Three beans, three personalities</span></h2>
+    </div>
+    <div class="ab-beans">
+      <article class="bean-card reveal" style="--bean-c:#5A3420">
+        <div class="bean-top">
+          <svg class="bean-ico" viewBox="0 0 48 48" aria-hidden="true"><ellipse cx="24" cy="24" rx="12" ry="17" transform="rotate(30 24 24)"/><path d="M16 11c7 7 9 17 16 27"/></svg>
+          <div>
+            <h3>Robusta</h3>
+            <p class="bean-sub"><span class="t-vi">Đậm, đắng, mạnh mẽ</span><span class="t-en">Bold, bitter, strong</span></p>
+          </div>
+        </div>
+        <p><span class="t-vi">Linh hồn của ly cà phê phin. Robusta mọc khoẻ ở vùng thấp, nhiều caffeine, thân dày, vị sô-cô-la đắng. Việt Nam là nơi trồng Robusta nhiều nhất thế giới.</span><span class="t-en">The soul of a phin coffee. Robusta grows well at lower altitudes, has lots of caffeine, a thick body and a bitter-chocolate taste. Vietnam grows more Robusta than anywhere else in the world.</span></p>
+        <dl class="bean-bars">
+          <div><dt><span class="t-vi">Caffeine</span><span class="t-en">Caffeine</span></dt><dd><span style="--w:90%"></span></dd></div>
+          <div><dt><span class="t-vi">Độ đắng</span><span class="t-en">Bitterness</span></dt><dd><span style="--w:85%"></span></dd></div>
+          <div><dt><span class="t-vi">Độ đậm</span><span class="t-en">Body</span></dt><dd><span style="--w:90%"></span></dd></div>
+          <div><dt><span class="t-vi">Độ chua</span><span class="t-en">Acidity</span></dt><dd><span style="--w:25%"></span></dd></div>
+        </dl>
+        <p class="bean-use"><span class="t-vi">Ở quán: 70% trong blend phin, rang vừa đậm</span><span class="t-en">At the cafe: 70% of our phin blend, medium-dark</span></p>
+      </article>
+      <article class="bean-card reveal" style="--bean-c:#B98150">
+        <div class="bean-top">
+          <svg class="bean-ico" viewBox="0 0 48 48" aria-hidden="true"><ellipse cx="24" cy="24" rx="11" ry="16" transform="rotate(30 24 24)"/><path d="M17 12c6 6 9 16 15 25"/></svg>
+          <div>
+            <h3>Arabica</h3>
+            <p class="bean-sub"><span class="t-vi">Thơm, ngọt, thanh</span><span class="t-en">Aromatic, sweet, bright</span></p>
+          </div>
+        </div>
+        <p><span class="t-vi">Trồng trên cao nguyên mát. Ít caffeine hơn, nhiều hương thơm: hoa, trái cây, caramel, với vị chua thanh dễ chịu.</span><span class="t-en">Grown in cool highlands. Less caffeine, more aroma: flowers, fruit, caramel, with a pleasant bright acidity.</span></p>
+        <dl class="bean-bars">
+          <div><dt><span class="t-vi">Caffeine</span><span class="t-en">Caffeine</span></dt><dd><span style="--w:45%"></span></dd></div>
+          <div><dt><span class="t-vi">Độ đắng</span><span class="t-en">Bitterness</span></dt><dd><span style="--w:35%"></span></dd></div>
+          <div><dt><span class="t-vi">Độ đậm</span><span class="t-en">Body</span></dt><dd><span style="--w:55%"></span></dd></div>
+          <div><dt><span class="t-vi">Độ chua</span><span class="t-en">Acidity</span></dt><dd><span style="--w:75%"></span></dd></div>
+        </dl>
+        <p class="bean-use"><span class="t-vi">Ở quán: espresso, coldbrew, hand drip (100% Arabica)</span><span class="t-en">At the cafe: espresso, cold brew, hand drip (100% Arabica)</span></p>
+      </article>
+      <article class="bean-card reveal" style="--bean-c:#8A5530">
+        <div class="bean-top">
+          <svg class="bean-ico" viewBox="0 0 48 48" aria-hidden="true"><ellipse cx="24" cy="24" rx="13" ry="18" transform="rotate(30 24 24)"/><path d="M15 10c7 7 10 18 17 29"/></svg>
+          <div>
+            <h3>Liberica</h3>
+            <p class="bean-sub"><span class="t-vi">Hiếm, lạ, thơm trái cây</span><span class="t-en">Rare, unusual, fruity</span></p>
+          </div>
+        </div>
+        <p><span class="t-vi">Loại hạt to, hiếm gặp, được trồng ít ở Việt Nam. Hương rất riêng: mít, xoài, quả mọng, với hậu ngọt kéo dài.</span><span class="t-en">A big, rare bean, grown in small amounts in Vietnam. Its flavour is like nothing else: jackfruit, mango, berries, and a long sweet finish.</span></p>
+        <dl class="bean-bars">
+          <div><dt><span class="t-vi">Caffeine</span><span class="t-en">Caffeine</span></dt><dd><span style="--w:50%"></span></dd></div>
+          <div><dt><span class="t-vi">Độ đắng</span><span class="t-en">Bitterness</span></dt><dd><span style="--w:40%"></span></dd></div>
+          <div><dt><span class="t-vi">Độ đậm</span><span class="t-en">Body</span></dt><dd><span style="--w:65%"></span></dd></div>
+          <div><dt><span class="t-vi">Độ chua</span><span class="t-en">Acidity</span></dt><dd><span style="--w:50%"></span></dd></div>
+        </dl>
+        <p class="bean-use"><span class="t-vi">Ở quán: hand drip Liberica QT, Gia Lai</span><span class="t-en">At the cafe: Liberica QT hand drip, Gia Lai</span></p>
+      </article>
+    </div>
+  </section>
+
+  <!-- HAND DRIP BEANS (filled in from cafe-data.js) -->
+  <section class="section" id="handdrip">
+    <div class="section-head">
+      <p class="kicker reveal"><span class="t-vi">Hand drip</span><span class="t-en">Hand drip</span></p>
+      <h2 class="reveal"><span class="t-vi">Hạt đang có ở quầy</span><span class="t-en">Beans on the bar right now</span></h2>
+      <p class="lead reveal"><span class="t-vi">Arabica và Liberica Việt Nam, rang nhạt đến vừa nhạt tuỳ đặc tính từng loại. Pha V60 hoặc espresso. Hạt thay đổi theo mùa.</span><span class="t-en">Vietnamese Arabica and Liberica, roasted light to medium-light to suit each coffee. Brewed as V60 or espresso. The beans change from time to time.</span></p>
+    </div>
+    <div class="hd-grid" data-hd-grid></div>
+  </section>
+
+  <!-- ROAST EXPLORER -->
+  <section class="section section-dark" id="roast">
+    <div class="section-head">
+      <p class="kicker reveal"><span class="t-vi">Khám phá độ rang</span><span class="t-en">Roast explorer</span></p>
+      <h2 class="reveal"><span class="t-vi">Kéo hạt cà phê, từ nhạt đến đậm</span><span class="t-en">Drag the bean, from light to dark</span></h2>
+      <p class="lead reveal"><span class="t-vi">Rang càng lâu, hạt càng sẫm màu: bớt chua, thêm đậm và đắng. Quán rang phần lớn hạt ở mức nhạt đến vừa, riêng phin rang vừa đậm. Kéo thanh bên dưới để xem hương vị thay đổi thế nào.</span><span class="t-en">The longer a bean roasts, the darker it gets: less acidity, more body and bitterness. We roast most of our beans light to medium, and our phin blend medium-dark. Drag the bar to see how the taste changes.</span></p>
+    </div>
+    <div class="rx" data-rx>
+      <div class="rx-visual" aria-hidden="true">
+        <div class="rx-cup"><span class="rx-coffee"></span></div>
+        <svg class="rx-bean" viewBox="0 0 120 160"><ellipse class="rx-bean-body" cx="60" cy="80" rx="46" ry="68" transform="rotate(18 60 80)"/><path class="rx-bean-line" d="M38 22c24 28 30 70 46 116"/><ellipse cx="44" cy="52" rx="10" ry="22" transform="rotate(18 44 52)" fill="rgba(255,255,255,.18)"/></svg>
+      </div>
+      <div class="rx-panel">
+        <p class="rx-level" data-rx-level></p>
+        <p class="rx-desc" data-rx-desc></p>
+        <div class="roast rx-roast">
+          <div class="roast-track">
+            <span class="roast-fill"></span>
+            <span class="rx-mark" style="--at:10">Hand drip</span>
+            <span class="rx-mark" style="--at:25">Cold brew</span>
+            <span class="rx-mark" style="--at:50">Espresso</span>
+            <span class="rx-mark" style="--at:75">Phin</span>
+            <input type="range" min="0" max="100" value="20" data-rx-input aria-label="Roast level, light to dark">
+          </div>
+          <div class="roast-ends" aria-hidden="true">
+            <span><span class="t-vi">Rang nhạt</span><span class="t-en">Light</span></span>
+            <span><span class="t-vi">Vừa</span><span class="t-en">Medium</span></span>
+            <span><span class="t-vi">Rang đậm</span><span class="t-en">Dark</span></span>
+          </div>
+        </div>
+        <dl class="rx-bars" data-rx-bars></dl>
+        <p class="rx-good" data-rx-good></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW WE BREW -->
+  <section class="section" id="brew">
+    <div class="section-head">
+      <p class="kicker reveal"><span class="t-vi">Cách pha</span><span class="t-en">How we brew</span></p>
+      <h2 class="reveal"><span class="t-vi">Mỗi cách pha, một ly khác nhau</span><span class="t-en">Every method makes a different cup</span></h2>
+    </div>
+
+    <article class="brew-row">
+      <figure class="brew-media reveal">
+        <video data-autoplay muted loop playsinline preload="none" poster="video/espresso-poster.jpg" aria-label="Barista pulling an espresso shot">
+          <source src="video/espresso.mp4" type="video/mp4">
+        </video>
+      </figure>
+      <div class="brew-copy">
+        <p class="brew-tag reveal">Espresso</p>
+        <h3 class="reveal"><span class="t-vi">100% Arabica, rang vừa</span><span class="t-en">100% Arabica, medium roast</span></h3>
+        <p class="reveal"><span class="t-vi">Nước nóng được ép qua cà phê xay thật mịn dưới áp suất cao. Kết quả là một shot đậm, sánh, với lớp crema nâu vàng ở trên: nền của latte, cappuccino, flat white và cà phê muối.</span><span class="t-en">Hot water is pushed through very finely ground coffee under high pressure. The result is a rich, syrupy shot with golden-brown crema on top: the base of our lattes, cappuccinos, flat whites and salted cream coffee.</span></p>
+        <ol class="brew-steps reveal">
+          <li><span class="t-vi">Xay mịn ngay trước khi pha</span><span class="t-en">Grind fine, right before brewing</span></li>
+          <li><span class="t-vi">Nén cà phê thật đều tay</span><span class="t-en">Tamp the coffee flat and even</span></li>
+          <li><span class="t-vi">Chiết xuất dưới áp suất cao</span><span class="t-en">Extract under high pressure</span></li>
+        </ol>
+      </div>
+    </article>
+
+    <article class="brew-row flip">
+      <figure class="brew-media reveal">
+        <video data-autoplay muted loop playsinline preload="none" poster="video/latte-art-poster.jpg" aria-label="Barista pouring steamed milk to draw latte art">
+          <source src="video/latte-art.mp4" type="video/mp4">
+        </video>
+      </figure>
+      <div class="brew-copy">
+        <p class="brew-tag reveal">Latte art</p>
+        <h3 class="reveal"><span class="t-vi">Sữa mịn như lụa</span><span class="t-en">Milk as smooth as silk</span></h3>
+        <p class="reveal"><span class="t-vi">Sữa được đánh bằng hơi nóng cho tới khi bọt li ti, bóng mịn. Barista rót từ trên cao để sữa hoà vào espresso, rồi hạ thấp ca để vẽ trái tim, lá hay thiên nga trên mặt ly.</span><span class="t-en">Milk is steamed until the foam is tiny, glossy and smooth. The barista pours from high up so the milk mixes into the espresso, then brings the jug down low to draw a heart, a leaf or a swan on top.</span></p>
+        <ol class="brew-steps reveal">
+          <li><span class="t-vi">Đánh sữa tạo bọt mịn</span><span class="t-en">Steam the milk to a fine foam</span></li>
+          <li><span class="t-vi">Rót cao để hoà với espresso</span><span class="t-en">Pour high to mix with the espresso</span></li>
+          <li><span class="t-vi">Hạ thấp ca để vẽ hình</span><span class="t-en">Pour low to draw the pattern</span></li>
+        </ol>
+      </div>
+    </article>
+
+    <article class="brew-row">
+      <figure class="brew-media reveal"><img src="images/phin-set.jpg" alt="Golden phin filter dripping coffee into a glass" loading="lazy"></figure>
+      <div class="brew-copy">
+        <p class="brew-tag reveal">Phin</p>
+        <h3 class="reveal"><span class="t-vi">70% Robusta, 30% Arabica</span><span class="t-en">70% Robusta, 30% Arabica</span></h3>
+        <p class="reveal"><span class="t-vi">Cách pha của người Việt. Blend phin của quán được rang vừa đậm cho hợp khẩu vị người Việt, rồi nước sôi nhỏ giọt chậm xuống ly. Uống đen, với sữa đặc, hay thành bạc xỉu nhiều sữa.</span><span class="t-en">The Vietnamese way. Our phin blend is roasted medium-dark to suit the Vietnamese palate, then hot water drips slowly into the glass. Drink it black, with condensed milk, or as milky bạc xỉu.</span></p>
+        <ol class="brew-steps reveal">
+          <li><span class="t-vi">Tráng phin bằng nước sôi</span><span class="t-en">Warm the phin with boiling water</span></li>
+          <li><span class="t-vi">Cho ít nước để cà phê nở</span><span class="t-en">Add a little water to let the coffee bloom</span></li>
+          <li><span class="t-vi">Châm đầy, đậy nắp, chờ từng giọt</span><span class="t-en">Fill up, cover, and wait for the drips</span></li>
+        </ol>
+      </div>
+    </article>
+
+    <article class="brew-row flip">
+      <figure class="brew-media reveal"><img src="images/kettle-pour.jpg" alt="Water poured from a gooseneck kettle into a pour-over dripper" loading="lazy"></figure>
+      <div class="brew-copy">
+        <p class="brew-tag reveal">Hand drip</p>
+        <h3 class="reveal"><span class="t-vi">Arabica &amp; Liberica, rang nhạt</span><span class="t-en">Arabica &amp; Liberica, light roast</span></h3>
+        <p class="reveal"><span class="t-vi">Nước nóng được rót chậm theo vòng tròn qua giấy lọc V60. Giấy lọc giữ lại dầu và cặn, nên ly cà phê trong, nhẹ, để hương hoa và trái cây của từng vùng trồng lên tiếng.</span><span class="t-en">Hot water is poured slowly, in circles, through a V60 paper filter. The paper holds back oils and sediment, so the cup is clean and light, and the floral, fruity notes of each farm can speak.</span></p>
+        <ol class="brew-steps reveal">
+          <li><span class="t-vi">Xay vừa, như hạt muối</span><span class="t-en">Medium grind, like coarse salt</span></li>
+          <li><span class="t-vi">Ủ 30 giây cho cà phê nở</span><span class="t-en">Bloom for 30 seconds</span></li>
+          <li><span class="t-vi">Rót chậm theo vòng tròn</span><span class="t-en">Pour slowly, in circles</span></li>
+        </ol>
+      </div>
+    </article>
+
+    <article class="brew-row">
+      <figure class="brew-media reveal"><img src="images/cold-drip-tower.jpg" alt="Tall cold drip tower next to the window" loading="lazy"></figure>
+      <div class="brew-copy">
+        <p class="brew-tag reveal"><span class="t-vi">Ủ lạnh &amp; Nitro</span><span class="t-en">Cold brew &amp; Nitro</span></p>
+        <h3 class="reveal"><span class="t-vi">100% Arabica, rang vừa nhạt</span><span class="t-en">100% Arabica, medium-light roast</span></h3>
+        <p class="reveal"><span class="t-vi">Cà phê được ủ với nước lạnh trong nhiều giờ, nên êm, ngọt tự nhiên và ít chua. Nạp thêm khí nitơ, ly nitro coldbrew mịn như kem với lớp bọt dày: nền của dòng Color Beans.</span><span class="t-en">Coffee steeps in cold water for many hours, so it turns out smooth, naturally sweet and low in acidity. Charge it with nitrogen and nitro cold brew pours silky, with a thick creamy head: the base of our Color Beans drinks.</span></p>
+        <ol class="brew-steps reveal">
+          <li><span class="t-vi">Xay thô</span><span class="t-en">Coarse grind</span></li>
+          <li><span class="t-vi">Ủ lạnh nhiều giờ</span><span class="t-en">Steep cold for hours</span></li>
+          <li><span class="t-vi">Lọc, rồi nạp nitơ cho dòng nitro</span><span class="t-en">Filter, then add nitrogen for nitro</span></li>
+        </ol>
+      </div>
+    </article>
+  </section>
+
+  <!-- BAR PHOTOS -->
+  <section class="section section-soft ab-strip-sec">
+    <div class="ab-strip">
+      <figure class="reveal"><img src="images/espresso-tools.jpg" alt="Tamper and espresso tools on the bar" loading="lazy"></figure>
+      <figure class="reveal"><img src="images/espresso-lamp.jpg" alt="Barista at the espresso machine under a warm lamp" loading="lazy"></figure>
+      <figure class="reveal"><img src="images/pour-closeup.jpg" alt="Close-up of a pour-over" loading="lazy"></figure>
+      <figure class="reveal"><img src="images/espresso-arm.jpg" alt="Barista working the espresso machine" loading="lazy"></figure>
+    </div>
+  </section>
+
+  <!-- BEANS TO TAKE HOME -->
+  <section class="section" id="take-home">
+    <div class="ab-split">
+      <figure class="ab-photo reveal"><img src="images/bean-tubes.jpg" alt="Coffee beans in labelled tubes on the bar" loading="lazy"></figure>
+      <div class="ab-copy">
+        <p class="kicker reveal"><span class="t-vi">Mang về nhà</span><span class="t-en">Take some home</span></p>
+        <h2 class="reveal"><span class="t-vi">Hạt rang tại quán, túi 250g</span><span class="t-en">Roasted here, in 250 g bags</span></h2>
+        <p class="lead reveal"><span class="t-vi">Pha ở nhà đúng vị bạn uống ở quán. Hỏi quầy bar để mua nhé.</span><span class="t-en">Brew the same coffee at home. Just ask at the bar.</span></p>
+        <ul class="take-list reveal">
+          <li><strong><span class="t-vi">Phin</span><span class="t-en">Phin blend</span></strong><span><span class="t-vi">70% Robusta, 30% Arabica · rang vừa đậm</span><span class="t-en">70% Robusta, 30% Arabica · medium-dark</span></span></li>
+          <li><strong>Espresso</strong><span><span class="t-vi">100% Arabica · rang vừa</span><span class="t-en">100% Arabica · medium</span></span></li>
+          <li><strong>Cold Brew</strong><span><span class="t-vi">100% Arabica · rang vừa nhạt</span><span class="t-en">100% Arabica · medium-light</span></span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section ab-cta">
+    <h2 class="reveal"><span class="t-vi">Ghé quán, thử một ly</span><span class="t-en">Come by and try a cup</span></h2>
+    <p class="lead reveal"><span class="t-vi">Hẻm 506 đường 3 Tháng 2. Mở cửa mỗi ngày.</span><span class="t-en">Alley 506, 3 Tháng 2 street. Open every day.</span></p>
+    <div class="hero-actions reveal">
+      <a class="btn btn-accent magnetic" href="index.html#menu"><span class="t-vi">Xem thực đơn</span><span class="t-en">See the menu</span></a>
+      <a class="btn btn-small" href="index.html#book"><span class="t-vi">Đặt bàn</span><span class="t-en">Book a table</span></a>
+      <a class="btn btn-small" data-directions target="_blank" rel="noopener"><span class="t-vi">Chỉ đường</span><span class="t-en">Directions</span></a>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <p class="footer-name">The Thousand Beans <span>· Lab Coffee</span></p>
+  <p>© <span data-year></span> · <span data-address-short></span></p>
+</footer>
+
+<script src="roast.js?v=12"></script>
+<script src="coffee.js?v=13"></script>
+</body>
+</html>

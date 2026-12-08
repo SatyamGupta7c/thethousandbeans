@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Thousand Beans · Lab Coffee</title>
+<meta name="description" content="The Thousand Beans – Lab Coffee. Cà phê đặc sản, pha thủ công tại Sài Gòn · Specialty coffee, brewed by hand in Saigon.">
+<meta name="theme-color" content="#F5EFE6">
+<script>
+  // set theme before paint to avoid a flash
+  (function () {
+    var t = localStorage.getItem("tb-theme");
+    if (!t) t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+    document.documentElement.dataset.theme = t;
+  })();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=14">
+<script src="cafe-data.js?v=12"></script>
+</head>
+<body class="lang-vi">
+
+<div class="scroll-progress" aria-hidden="true"></div>
+
+<header class="nav" data-nav>
+  <a class="brand" href="#top" aria-label="The Thousand Beans">
+    <svg class="brand-bean" viewBox="0 0 32 32" aria-hidden="true"><ellipse cx="16" cy="16" rx="10" ry="13" transform="rotate(30 16 16)"/><path d="M10 7c5 5 7 12 12 18" /></svg>
+    <span>The Thousand Beans</span>
+  </a>
+  <nav class="nav-links" aria-label="Main">
+    <a href="#story"><span class="t-vi">Câu chuyện</span><span class="t-en">Story</span></a>
+    <a href="#lab"><span class="t-vi">Phòng pha</span><span class="t-en">Brew lab</span></a>
+    <a href="#menu"><span class="t-vi">Thực đơn</span><span class="t-en">Menu</span></a>
+    <a href="#gallery"><span class="t-vi">Hình ảnh</span><span class="t-en">Gallery</span></a>
+    <a href="#reviews"><span class="t-vi">Đánh giá</span><span class="t-en">Reviews</span></a>
+    <a href="#visit"><span class="t-vi">Ghé quán</span><span class="t-en">Visit</span></a>
+    <a href="coffee.html"><span class="t-vi">Về chúng tôi</span><span class="t-en">About us</span></a>
+  </nav>
+  <div class="nav-tools">
+    <span class="open-pill" data-open-pill><span class="dot"></span><span data-open-text></span></span>
+    <button class="icon-btn" type="button" data-theme-toggle aria-label="Toggle light and dark mode">
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>
+    </button>
+    <div class="lang-switch" role="group" aria-label="Language">
+      <button type="button" data-lang="vi" aria-pressed="true">VI</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-media" data-parallax>
+      <img src="images/storefront.jpg" alt="The Thousand Beans storefront covered in ivy, with flowers and a red wall">
+    </div>
+    <div class="hero-shade"></div>
+    <div class="hero-content">
+      <p class="eyebrow reveal"><span class="t-vi">Lab Coffee · Sài Gòn</span><span class="t-en">Lab Coffee · Saigon</span></p>
+      <h1 class="reveal">The Thousand<br>Beans</h1>
+      <p class="hero-rotator reveal">
+        <span class="t-vi">Hôm nay thử</span><span class="t-en">Today, try</span>
+        <span class="rotator" data-rotator aria-live="polite"></span>
+      </p>
+      <p class="hero-tagline reveal"><span class="t-vi" data-tagline-vi></span><span class="t-en" data-tagline-en></span></p>
+      <div class="hero-actions reveal">
+        <a class="btn btn-accent magnetic" href="#menu"><span class="t-vi">Xem thực đơn</span><span class="t-en">See the menu</span></a>
+        <a class="btn btn-glass magnetic" href="#book"><span class="t-vi">Đặt bàn</span><span class="t-en">Book a table</span></a>
+      </div>
+    </div>
+    <div class="spin-badge" aria-hidden="true">
+      <svg viewBox="0 0 120 120">
+        <defs><path id="circlePath" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs>
+        <text><textPath href="#circlePath" textLength="286" lengthAdjust="spacingAndGlyphs">THE THOUSAND BEANS · LAB COFFEE · </textPath></text>
+      </svg>
+      <svg class="spin-badge-bean" viewBox="0 0 32 32"><ellipse cx="16" cy="16" rx="9" ry="12" transform="rotate(30 16 16)"/><path d="M10.5 8c4.5 4.5 6.5 11 11 16"/></svg>
+    </div>
+    <a class="scroll-cue" href="#story" aria-label="Scroll down"><span></span></a>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Cà phê phin</span><i>✦</i><span>Cà phê muối</span><i>✦</i><span>Cold brew</span><i>✦</i><span>Nitro</span><i>✦</i><span>Espresso</span><i>✦</i><span>Pour-over</span><i>✦</i><span>Kombucha</span><i>✦</i><span>Trà trái cây</span><i>✦</i>
+      <span>Cà phê phin</span><i>✦</i><span>Cà phê muối</span><i>✦</i><span>Cold brew</span><i>✦</i><span>Nitro</span><i>✦</i><span>Espresso</span><i>✦</i><span>Pour-over</span><i>✦</i><span>Kombucha</span><i>✦</i><span>Trà trái cây</span><i>✦</i>
+    </div>
+  </div>
+
+  <!-- STORY -->
+  <section class="section" id="story">
+    <div class="story">
+      <div class="story-text">
+        <p class="kicker reveal"><span class="t-vi">Câu chuyện</span><span class="t-en">Our story</span></p>
+        <h2 class="reveal"><span class="t-vi">Một phòng thí nghiệm cà phê, ấm như nhà</span><span class="t-en">A coffee lab that feels like home</span></h2>
+        <p class="lead reveal"><span class="t-vi">Sau bức tường dây leo là quầy bar gỗ, máy xay, ấm rót và tháp ủ lạnh. Mỗi ly được pha cẩn thận, rồi bạn chọn một góc: bàn dài cạnh cửa sổ, ghế lười, quầy bar hay kệ sách đầy truyện tranh.</span><span class="t-en">Behind the ivy wall: a wooden bar, grinders, gooseneck kettles and a cold drip tower. Every cup is brewed with care, then you pick your corner: the long table by the window, a bean bag, the bar, or a shelf full of manga.</span></p>
+        <a class="story-more reveal" href="coffee.html"><span class="t-vi">Đọc câu chuyện “từ nông trại đến tách” →</span><span class="t-en">Read our “farm to cup” story →</span></a>
+        <ul class="features">
+          <li class="tilt reveal">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12l-2 7H8z"/><path d="M8 10c0 6 8 6 8 0M12 16v5M9 21h6"/></svg>
+            <strong><span class="t-vi">Pha thủ công</span><span class="t-en">Hand-brewed</span></strong>
+            <span><span class="t-vi">Pour-over, ủ lạnh, espresso</span><span class="t-en">Pour-over, cold drip, espresso</span></span>
+          </li>
+          <li class="tilt reveal">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h6a2 2 0 0 1 2 2v13a2 2 0 0 0-2-2H4zM20 5h-6a2 2 0 0 0-2 2v13a2 2 0 0 1 2-2h6z"/></svg>
+            <strong><span class="t-vi">Sách &amp; truyện tranh</span><span class="t-en">Books &amp; manga</span></strong>
+            <span><span class="t-vi">Đọc thoải mái tại quán</span><span class="t-en">Read while you stay</span></span>
+          </li>
+          <li class="tilt reveal">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="11" rx="1.5"/><path d="M1 19h22"/></svg>
+            <strong><span class="t-vi">Góc học &amp; làm việc</span><span class="t-en">Study &amp; work</span></strong>
+            <span><span class="t-vi">Bàn dài, quầy bar, yên tĩnh</span><span class="t-en">Long tables, bar seats, calm</span></span>
+          </li>
+          <li class="tilt reveal">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21c-4-3-7-6.5-7-10a7 7 0 0 1 14 0c0 3.5-3 7-7 10z"/><path d="M12 21V9M12 13l-3-3M12 15l3-3"/></svg>
+            <strong><span class="t-vi">Xanh mát</span><span class="t-en">Green &amp; leafy</span></strong>
+            <span><span class="t-vi">Dây leo, ban công, cây xanh</span><span class="t-en">Ivy, balcony, plants</span></span>
+          </li>
+        </ul>
+      </div>
+      <div class="story-photos">
+        <figure class="ph ph-a reveal" data-rotate="images/window-seat.jpg, images/lounge-lamps.jpg, images/interior-sacks.jpg, images/display-bar.jpg, images/street-ivy.jpg"><img src="images/window-seat.jpg" alt="Inside the cafe" loading="lazy"></figure>
+        <figure class="ph ph-b reveal" data-rotate="images/barista.jpg, images/barista-grinder.jpg, images/espresso-warm.jpg, images/dripper-bar.jpg, images/tamping.jpg"><img src="images/barista.jpg" alt="Baristas at work behind the bar" loading="lazy"></figure>
+        <figure class="ph ph-c reveal" data-rotate="images/latte-art.jpg, images/lamp-window.jpg, images/bean-tubes.jpg, images/matcha-latte.jpg"><img src="images/latte-art.jpg" alt="Coffee and details around the cafe" loading="lazy"></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- BREW LAB -->
+  <section class="section section-dark" id="lab">
+    <div class="lab">
+      <div class="lab-head">
+        <p class="kicker reveal"><span class="t-vi">Phòng pha chế</span><span class="t-en">The brew lab</span></p>
+        <h2 class="reveal"><span class="t-vi">Chọn cách pha của bạn</span><span class="t-en">Pick your brew method</span></h2>
+      </div>
+      <div class="lab-tabs" role="tablist" aria-label="Brew methods" data-lab-tabs></div>
+      <div class="lab-panel" data-lab-panel>
+        <figure class="lab-photo" data-lab-media></figure>
+        <div class="lab-info">
+          <h3 data-lab-title></h3>
+          <p data-lab-desc></p>
+          <dl class="lab-stats" data-lab-stats></dl>
+          <div class="roast">
+            <div class="roast-head">
+              <span class="roast-label"><span class="t-vi">Kéo để đổi độ rang</span><span class="t-en">Drag to change the roast</span></span>
+              <strong class="roast-name" data-roast-name></strong>
+            </div>
+            <div class="roast-track">
+              <span class="roast-fill"></span>
+              <span class="roast-pick" aria-hidden="true"><span class="t-vi">Quán rang</span><span class="t-en">Our roast</span></span>
+              <input type="range" min="0" max="100" value="50" data-roast aria-label="Roast level, light to dark">
+            </div>
+            <div class="roast-ends" aria-hidden="true">
+              <span><span class="t-vi">Rang nhạt</span><span class="t-en">Light</span></span>
+              <span><span class="t-vi">Rang đậm</span><span class="t-en">Dark</span></span>
+            </div>
+          </div>
+          <a class="lab-more" href="coffee.html#roast"><span class="t-vi">Tìm hiểu về hạt và cách rang →</span><span class="t-en">More about our beans and roasting →</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section class="section" id="menu">
+    <div class="menu-wrap">
+      <div class="section-head">
+        <p class="kicker reveal"><span class="t-vi">Thực đơn</span><span class="t-en">Menu</span></p>
+        <h2 class="reveal"><span class="t-vi">Uống gì hôm nay?</span><span class="t-en">What are you drinking today?</span></h2>
+        <p class="draft-note" data-draft-note hidden><span class="t-vi">Thực đơn đầy đủ và giá đang được cập nhật.</span><span class="t-en">Full menu and prices coming soon.</span></p>
+      </div>
+      <div class="menu-tabs" role="tablist" aria-label="Menu categories" data-menu-tabs></div>
+      <p class="menu-cat-note" data-menu-cat-note hidden></p>
+      <ul class="menu-grid" data-menu-grid></ul>
+      <ul class="menu-list" data-menu-list hidden></ul>
+      <p class="vat-note" data-vat-note hidden></p>
+      <div class="order-links" data-order-links hidden>
+        <span><span class="t-vi">Đặt giao hàng:</span><span class="t-en">Order delivery:</span></span>
+        <a class="btn btn-small" data-grab hidden>GrabFood</a>
+        <a class="btn btn-small" data-shopee hidden>ShopeeFood</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="section section-soft" id="gallery">
+    <div class="section-head">
+      <p class="kicker reveal"><span class="t-vi">Hình ảnh</span><span class="t-en">Gallery</span></p>
+      <h2 class="reveal"><span class="t-vi">Mỗi góc một câu chuyện</span><span class="t-en">Every corner has a story</span></h2>
+      <p class="hint reveal"><span class="t-vi">Bấm vào ảnh để xem lớn hơn.</span><span class="t-en">Tap a photo to see it bigger.</span></p>
+    </div>
+    <div class="gallery" data-gallery>
+      <button class="g-item reveal" type="button"><img src="images/rattan-lamps.jpg" alt="Long wooden table under rattan lamps" loading="lazy"></button>
+      <button class="g-item reveal" type="button"><img src="images/kettle-pour.jpg" alt="Barista pouring a pour-over with a gooseneck kettle" loading="lazy"></button>
+      <button class="g-item reveal" type="button"><img src="images/lounge.jpg" alt="Lounge with bean bag, leather sofa and the bar behind" loading="lazy"></button>
+      <button class="g-item reveal" type="button"><img src="images/hero-whipped-coffee.jpg" alt="Iced coffee topped with whipped cream" loading="lazy"></button>
+      <button class="g-item reveal" type="button"><img src="images/big-table.jpg" alt="Big shared table by the glass door and a wall of sticky notes" loading="lazy"></button>
+      <button class="g-item reveal" type="button"><img src="images/drink-red-tea.jpg" alt="Iced fruit tea with lemongrass" loading="lazy"></button>
+      <button class="g-item reveal" type="button"><img src="images/bookshelf.jpg" alt="Tall wooden bookshelves with paintings" loading="lazy"></button>
+      <button class="g-item reveal" type="button"><img src="images/pour-over-bar.jpg" alt="Pour-over bar with kettles, drippers and flowers" loading="lazy"></button>
+      <button class="g-item reveal" type="button"><img src="images/cold-drip-tower.jpg" alt="Cold drip tower by the window" loading="lazy"></button>
+      <button class="g-item reveal" type="button"><img src="images/cup-shelf.jpg" alt="Shelf of coffee beans, cups and books next to a bean bag" loading="lazy"></button>
+      <button class="g-item reveal" type="button"><img src="images/espresso-pull.jpg" alt="Barista pulling an espresso shot" loading="lazy"></button>
+      <button class="g-item reveal" type="button"><img src="images/espresso-bar.jpg" alt="Espresso machine and grinders on the wooden bar" loading="lazy"></button>
+      <button class="g-item reveal" type="button"><img src="images/stone-nook.jpg" alt="Stone-wall nook with leather stools" loading="lazy"></button>
+      <button class="g-item reveal" type="button"><img src="images/manga-corner.jpg" alt="Shelf of Vietnamese manga" loading="lazy"></button>
+      <button class="g-item reveal" type="button"><img src="images/croissant-latte.jpg" alt="Croissant, pain au chocolat and iced latte" loading="lazy"></button>
+      <button class="g-item reveal" type="button"><img src="images/matcha-latte.jpg" alt="Iced matcha latte on the bar scale" loading="lazy"></button>
+      <button class="g-item reveal" type="button"><img src="images/flavor-wheel.jpg" alt="Coffee flavor wheel poster on the wall" loading="lazy"></button>
+      <button class="g-item reveal" type="button"><img src="images/flowers-table.jpg" alt="Little vase of flowers on a table, lounge behind" loading="lazy"></button>
+      <button class="g-item reveal" type="button"><img src="images/balcony-view.jpg" alt="Balcony with hanging plants over the street" loading="lazy"></button>
+      <button class="g-item reveal" type="button"><img src="images/drink-iced-coffee.jpg" alt="Iced coffee topped with a sprig of herbs" loading="lazy"></button>
+      <button class="g-item reveal" type="button"><img src="images/iced-tea.jpg" alt="Fruit iced tea" loading="lazy"></button>
+      <button class="g-item reveal" type="button"><img src="images/storefront-night.jpg" alt="The cafe at night with its lit sign" loading="lazy"></button>
+      <button class="g-item reveal" type="button"><img src="images/lamp-window.jpg" alt="Rattan lamp glowing by the window" loading="lazy"></button>
+      <button class="g-item reveal" type="button"><img src="images/interior-sacks.jpg" alt="Long bar table with coffee sacks underneath" loading="lazy"></button>
+      <button class="g-item reveal" type="button"><img src="images/dripper-bar.jpg" alt="Pour-over drippers on the bar" loading="lazy"></button>
+      <button class="g-item reveal" type="button"><img src="images/hand-drip-board.jpg" alt="Hand drip bean menu on the bar" loading="lazy"></button>
+      <button class="g-item reveal" type="button"><img src="images/tamping.jpg" alt="Barista tamping espresso" loading="lazy"></button>
+    </div>
+  </section>
+
+  <!-- REVIEWS (filled in from cafe-data.js) -->
+  <section class="section reviews-sec" id="reviews">
+    <div class="section-head">
+      <p class="kicker reveal"><span class="t-vi">Khách nói gì</span><span class="t-en">What guests say</span></p>
+      <h2 class="reveal"><span class="t-vi">Lời khen từ những vị khách quen</span><span class="t-en">Kind words from our regulars</span></h2>
+    </div>
+    <div class="rv-track" data-reviews>
+      <div class="rv-stage" data-rv-stage></div>
+      <div class="rv-dots" data-rv-dots aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <!-- BOOK -->
+  <section class="section" id="book">
+    <div class="book">
+      <div class="book-copy">
+        <p class="kicker reveal"><span class="t-vi">Đặt bàn</span><span class="t-en">Reservations</span></p>
+        <h2 class="reveal"><span class="t-vi">Giữ chỗ cho nhóm bạn</span><span class="t-en">Save a table for your group</span></h2>
+        <p class="lead reveal" data-mode="sheet"><span class="t-vi">Điền thông tin và bấm gửi. Quán sẽ gọi hoặc nhắn tin cho bạn để xác nhận.</span><span class="t-en">Fill this in and press send. The cafe will call or message you to confirm.</span></p>
+        <p class="lead reveal" data-mode="zalo"><span class="t-vi">Điền thông tin và bấm gửi. Tin nhắn được chép sẵn để bạn dán vào Zalo của quán.</span><span class="t-en">Fill this in and press send. Your message is copied, ready to paste into the cafe's Zalo chat.</span></p>
+        <figure class="book-photo reveal" data-rotate="images/stone-nook.jpg, images/lounge-lamps.jpg, images/big-table.jpg"><img src="images/stone-nook.jpg" alt="" loading="lazy"></figure>
+      </div>
+      <form class="book-form reveal" data-book-form>
+        <div class="hp" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
+        <label><span class="t-vi">Tên của bạn</span><span class="t-en">Your name</span>
+          <input name="name" required autocomplete="name"></label>
+        <label><span class="t-vi">Số điện thoại</span><span class="t-en">Phone number</span>
+          <input name="phone" type="tel" required autocomplete="tel"></label>
+        <label><span class="t-vi">Ngày</span><span class="t-en">Date</span>
+          <input name="date" type="date" required></label>
+        <label><span class="t-vi">Giờ</span><span class="t-en">Time</span>
+          <input name="time" type="time" required></label>
+        <div class="full people">
+          <span class="people-label"><span class="t-vi">Số người</span><span class="t-en">Number of people</span></span>
+          <div class="stepper">
+            <button type="button" data-step="-1" aria-label="Fewer people">−</button>
+            <output data-people-out>2</output>
+            <button type="button" data-step="1" aria-label="More people">+</button>
+          </div>
+          <input type="hidden" name="people" value="2">
+        </div>
+        <label class="full"><span class="t-vi">Ghi chú</span><span class="t-en">Notes</span>
+          <textarea name="note" rows="3"></textarea></label>
+        <button class="btn btn-accent full magnetic" type="submit" data-book-submit>
+          <span data-mode="sheet"><span class="t-vi">Gửi đặt bàn</span><span class="t-en">Send booking</span></span>
+          <span data-mode="zalo"><span class="t-vi">Gửi qua Zalo</span><span class="t-en">Send via Zalo</span></span>
+          <span class="spinner" aria-hidden="true"></span>
+        </button>
+        <p class="privacy full"><span class="t-vi">Tên và số điện thoại chỉ được dùng để giữ bàn cho bạn.</span><span class="t-en">Your name and phone number are only used to hold your table.</span></p>
+        <p class="form-status full" data-form-status role="status"></p>
+
+        <div class="book-success" data-book-success hidden>
+          <svg class="check" viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="24"/><path d="M15 27l7 7 15-16"/></svg>
+          <h3><span class="t-vi">Đã gửi yêu cầu đặt bàn!</span><span class="t-en">Booking request sent!</span></h3>
+          <p data-success-summary></p>
+          <p class="muted"><span class="t-vi">Quán sẽ gọi hoặc nhắn tin để xác nhận. Cần gấp? Gọi </span><span class="t-en">The cafe will call or message you to confirm. In a hurry? Call </span><a data-call data-phone-text></a>.</p>
+          <button class="btn btn-small" type="button" data-book-again><span class="t-vi">Đặt bàn khác</span><span class="t-en">Make another booking</span></button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- VISIT -->
+  <section class="section section-dark" id="visit">
+    <div class="visit">
+      <div class="visit-info">
+        <p class="kicker reveal"><span class="t-vi">Ghé quán</span><span class="t-en">Visit us</span></p>
+        <h2 class="reveal"><span class="t-vi">Hẹn gặp bạn ở hẻm 506</span><span class="t-en">See you in alley 506</span></h2>
+        <div class="status-card reveal" data-status-card>
+          <span class="dot"></span>
+          <div>
+            <strong data-status-main></strong>
+            <span data-status-sub></span>
+          </div>
+        </div>
+        <h3><span class="t-vi">Địa chỉ</span><span class="t-en">Address</span></h3>
+        <p data-address></p>
+        <h3><span class="t-vi">Giờ mở cửa</span><span class="t-en">Opening hours</span></h3>
+        <dl class="hours" data-hours></dl>
+        <div class="contact-buttons">
+          <a class="btn btn-accent magnetic" data-directions target="_blank" rel="noopener"><span class="t-vi">Chỉ đường</span><span class="t-en">Directions</span></a>
+          <a class="btn btn-glass" data-call><span class="t-vi">Gọi</span><span class="t-en">Call</span> <span data-phone-text></span></a>
+          <a class="btn btn-glass" data-zalo target="_blank" rel="noopener">Zalo</a>
+          <a class="btn btn-glass icon-only" data-facebook target="_blank" rel="noopener" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"/></svg>
+          </a>
+          <a class="btn btn-glass icon-only" data-instagram target="_blank" rel="noopener" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.8"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="map reveal" data-map></div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <p class="footer-name">The Thousand Beans <span>· Lab Coffee</span></p>
+  <p>© <span data-year></span> · <span data-address-short></span></p>
+</footer>
+
+<nav class="mobile-bar" aria-label="Quick actions">
+  <a data-directions target="_blank" rel="noopener"><span class="t-vi">Chỉ đường</span><span class="t-en">Directions</span></a>
+  <a href="#menu"><span class="t-vi">Thực đơn</span><span class="t-en">Menu</span></a>
+  <a data-call><span class="t-vi">Gọi</span><span class="t-en">Call</span></a>
+</nav>
+
+<dialog class="lightbox" data-lightbox aria-label="Photo viewer">
+  <button class="lb-close" type="button" data-lb-close aria-label="Close">✕</button>
+  <button class="lb-nav lb-prev" type="button" data-lb-prev aria-label="Previous photo">‹</button>
+  <img data-lb-img alt="">
+  <button class="lb-nav lb-next" type="button" data-lb-next aria-label="Next photo">›</button>
+  <p class="lb-caption" data-lb-caption></p>
+</dialog>
+
+<script src="roast.js?v=12"></script>
+<script src="app.js?v=12"></script>
+</body>
+</html>
